@@ -280,3 +280,5 @@ django_starter_buttercms/media/
 .env
 .envs/*
 !.envs/.local/
+.vercel
+.env*
