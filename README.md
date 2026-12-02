@@ -73,6 +73,14 @@ Our starter app can be deployed to Heroku with the click of a button:
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/ButterCMS/django-starter-buttercms/&env[BUTTERCMS_API_TOKEN]=check%20https://buttercms.com/settings)
 
+#### Vercel
+
+The live demo runs on Vercel, built from the `Dockerfile` and `vercel.json` in this repository. It needs these environment variables:
+
+- `BUTTERCMS_API_TOKEN`: your ButterCMS API token
+- `DJANGO_SECRET_KEY`: a long random string
+- `DJANGO_ADMIN_URL`: the path of the Django admin, e.g. `admin/`
+
 ### 5.) Previewing and Draft Changes
 
 Your starter app allows you to preview draft changes made to content in your
